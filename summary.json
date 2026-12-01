@@ -1,52 +1,52 @@
 {
-  "headline": "A steady week. MRR is $3,322,583 and no market moved more than 8%.",
+  "headline": "A steady week. MRR is $3,328,453 and no market moved more than 8%.",
   "bullets": [
     "No market moved more than 8% this week. A steady week."
   ],
   "watch": "Check whether the biggest move is a one-off (campaign, outage, pricing) before planning around it.",
-  "week_ending": "2026-11-29",
+  "week_ending": "2026-11-30",
   "source": "rules",
-  "generated_at": "2026-11-30 11:25 UTC",
+  "generated_at": "2026-12-01 19:02 UTC",
   "facts": [
     {
       "market": "India",
       "stage": "Scaling",
-      "signups": 2438,
-      "signups_wow": -0.043,
-      "mrr": 1227283,
+      "signups": 2484,
+      "signups_wow": -0.015,
+      "mrr": 1230252,
       "mrr_wow": 0.014,
       "weekly_churn_rate": 0.0094,
-      "churn_change_pts": 0.03
+      "churn_change_pts": 0.04
     },
     {
       "market": "Japan",
       "stage": "Mature",
-      "signups": 840,
-      "signups_wow": 0.033,
-      "mrr": 1125616,
+      "signups": 831,
+      "signups_wow": 0.007,
+      "mrr": 1126503,
       "mrr_wow": 0.005,
-      "weekly_churn_rate": 0.0042,
-      "churn_change_pts": -0.02
+      "weekly_churn_rate": 0.0041,
+      "churn_change_pts": -0.03
     },
     {
       "market": "Korea",
       "stage": "Growing",
-      "signups": 937,
-      "signups_wow": 0.005,
-      "mrr": 619653,
+      "signups": 927,
+      "signups_wow": -0.022,
+      "mrr": 620737,
       "mrr_wow": 0.012,
-      "weekly_churn_rate": 0.0057,
-      "churn_change_pts": 0.01
+      "weekly_churn_rate": 0.0059,
+      "churn_change_pts": 0.04
     },
     {
       "market": "Southeast Asia",
       "stage": "Early",
-      "signups": 845,
-      "signups_wow": 0.016,
-      "mrr": 350031,
+      "signups": 849,
+      "signups_wow": 0.004,
+      "mrr": 350961,
       "mrr_wow": 0.016,
-      "weekly_churn_rate": 0.0119,
-      "churn_change_pts": -0.06
+      "weekly_churn_rate": 0.0117,
+      "churn_change_pts": -0.07
     }
   ]
 }
