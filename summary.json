@@ -1,52 +1,52 @@
 {
-  "headline": "A steady week. MRR is $3,354,989 and no market moved more than 8%.",
+  "headline": "A steady week. MRR is $3,358,132 and no market moved more than 8%.",
   "bullets": [
     "No market moved more than 8% this week. A steady week."
   ],
   "watch": "Check whether the biggest move is a one-off (campaign, outage, pricing) before planning around it.",
-  "week_ending": "2026-12-05",
+  "week_ending": "2026-12-06",
   "source": "rules",
-  "generated_at": "2026-12-06 10:11 UTC",
+  "generated_at": "2026-12-07 11:19 UTC",
   "facts": [
     {
       "market": "India",
       "stage": "Scaling",
-      "signups": 2563,
-      "signups_wow": 0.038,
-      "mrr": 1243385,
+      "signups": 2575,
+      "signups_wow": 0.056,
+      "mrr": 1244921,
       "mrr_wow": 0.014,
-      "weekly_churn_rate": 0.0096,
-      "churn_change_pts": 0.01
+      "weekly_churn_rate": 0.0097,
+      "churn_change_pts": 0.03
     },
     {
       "market": "Japan",
       "stage": "Mature",
-      "signups": 854,
-      "signups_wow": 0.008,
-      "mrr": 1130181,
+      "signups": 864,
+      "signups_wow": 0.029,
+      "mrr": 1130619,
       "mrr_wow": 0.004,
-      "weekly_churn_rate": 0.0042,
-      "churn_change_pts": 0.02
+      "weekly_churn_rate": 0.0041,
+      "churn_change_pts": -0.01
     },
     {
       "market": "Korea",
       "stage": "Growing",
-      "signups": 939,
-      "signups_wow": 0.005,
-      "mrr": 626192,
+      "signups": 935,
+      "signups_wow": -0.002,
+      "mrr": 626868,
       "mrr_wow": 0.012,
-      "weekly_churn_rate": 0.0055,
+      "weekly_churn_rate": 0.0054,
       "churn_change_pts": -0.03
     },
     {
       "market": "Southeast Asia",
       "stage": "Early",
-      "signups": 892,
-      "signups_wow": 0.059,
-      "mrr": 355231,
-      "mrr_wow": 0.017,
-      "weekly_churn_rate": 0.0123,
-      "churn_change_pts": 0.04
+      "signups": 899,
+      "signups_wow": 0.064,
+      "mrr": 355724,
+      "mrr_wow": 0.016,
+      "weekly_churn_rate": 0.0128,
+      "churn_change_pts": 0.09
     }
   ]
 }
