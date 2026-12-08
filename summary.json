@@ -1,52 +1,52 @@
 {
-  "headline": "A steady week. MRR is $3,358,132 and no market moved more than 8%.",
+  "headline": "A steady week. MRR is $3,364,234 and no market moved more than 8%.",
   "bullets": [
     "No market moved more than 8% this week. A steady week."
   ],
   "watch": "Check whether the biggest move is a one-off (campaign, outage, pricing) before planning around it.",
-  "week_ending": "2026-12-06",
+  "week_ending": "2026-12-07",
   "source": "rules",
-  "generated_at": "2026-12-07 11:19 UTC",
+  "generated_at": "2026-12-08 13:03 UTC",
   "facts": [
     {
       "market": "India",
       "stage": "Scaling",
-      "signups": 2575,
-      "signups_wow": 0.056,
-      "mrr": 1244921,
+      "signups": 2562,
+      "signups_wow": 0.031,
+      "mrr": 1247940,
       "mrr_wow": 0.014,
-      "weekly_churn_rate": 0.0097,
-      "churn_change_pts": 0.03
+      "weekly_churn_rate": 0.0098,
+      "churn_change_pts": 0.04
     },
     {
       "market": "Japan",
       "stage": "Mature",
-      "signups": 864,
-      "signups_wow": 0.029,
-      "mrr": 1130619,
+      "signups": 865,
+      "signups_wow": 0.041,
+      "mrr": 1131466,
       "mrr_wow": 0.004,
-      "weekly_churn_rate": 0.0041,
-      "churn_change_pts": -0.01
+      "weekly_churn_rate": 0.0042,
+      "churn_change_pts": 0.01
     },
     {
       "market": "Korea",
       "stage": "Growing",
-      "signups": 935,
-      "signups_wow": -0.002,
-      "mrr": 626868,
+      "signups": 950,
+      "signups_wow": 0.025,
+      "mrr": 628079,
       "mrr_wow": 0.012,
       "weekly_churn_rate": 0.0054,
-      "churn_change_pts": -0.03
+      "churn_change_pts": -0.04
     },
     {
       "market": "Southeast Asia",
       "stage": "Early",
-      "signups": 899,
-      "signups_wow": 0.064,
-      "mrr": 355724,
+      "signups": 900,
+      "signups_wow": 0.06,
+      "mrr": 356749,
       "mrr_wow": 0.016,
-      "weekly_churn_rate": 0.0128,
-      "churn_change_pts": 0.09
+      "weekly_churn_rate": 0.0127,
+      "churn_change_pts": 0.1
     }
   ]
 }
