@@ -1,52 +1,53 @@
 {
-  "headline": "A steady week. MRR is $3,364,234 and no market moved more than 8%.",
+  "headline": "MRR is $3,370,464. The biggest mover is Southeast Asia (+10% signups).",
   "bullets": [
-    "No market moved more than 8% this week. A steady week."
+    "Southeast Asia: signups up 10% week over week, MRR +1.7%.",
+    "Korea: signups up 8% week over week, MRR +1.2%."
   ],
   "watch": "Check whether the biggest move is a one-off (campaign, outage, pricing) before planning around it.",
-  "week_ending": "2026-12-07",
+  "week_ending": "2026-12-08",
   "source": "rules",
-  "generated_at": "2026-12-08 13:03 UTC",
+  "generated_at": "2026-12-09 14:38 UTC",
   "facts": [
     {
       "market": "India",
       "stage": "Scaling",
       "signups": 2562,
-      "signups_wow": 0.031,
-      "mrr": 1247940,
-      "mrr_wow": 0.014,
-      "weekly_churn_rate": 0.0098,
-      "churn_change_pts": 0.04
+      "signups_wow": 0.024,
+      "mrr": 1250878,
+      "mrr_wow": 0.015,
+      "weekly_churn_rate": 0.0096,
+      "churn_change_pts": 0.01
     },
     {
       "market": "Japan",
       "stage": "Mature",
-      "signups": 865,
-      "signups_wow": 0.041,
-      "mrr": 1131466,
+      "signups": 853,
+      "signups_wow": 0.015,
+      "mrr": 1132357,
       "mrr_wow": 0.004,
-      "weekly_churn_rate": 0.0042,
+      "weekly_churn_rate": 0.0043,
       "churn_change_pts": 0.01
     },
     {
       "market": "Korea",
       "stage": "Growing",
-      "signups": 950,
-      "signups_wow": 0.025,
-      "mrr": 628079,
+      "signups": 973,
+      "signups_wow": 0.08,
+      "mrr": 629429,
       "mrr_wow": 0.012,
       "weekly_churn_rate": 0.0054,
-      "churn_change_pts": -0.04
+      "churn_change_pts": -0.03
     },
     {
       "market": "Southeast Asia",
       "stage": "Early",
-      "signups": 900,
-      "signups_wow": 0.06,
-      "mrr": 356749,
-      "mrr_wow": 0.016,
-      "weekly_churn_rate": 0.0127,
-      "churn_change_pts": 0.1
+      "signups": 913,
+      "signups_wow": 0.099,
+      "mrr": 357800,
+      "mrr_wow": 0.017,
+      "weekly_churn_rate": 0.0123,
+      "churn_change_pts": 0.0
     }
   ]
 }
