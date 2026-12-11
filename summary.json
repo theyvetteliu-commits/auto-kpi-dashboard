@@ -1,52 +1,52 @@
 {
-  "headline": "MRR is $3,376,351. The biggest mover is Korea (+10% signups).",
+  "headline": "MRR is $3,382,263. The biggest mover is Korea (+9% signups).",
   "bullets": [
-    "Korea: signups up 10% week over week, MRR +1.2%."
+    "Korea: signups up 9% week over week, MRR +1.2%."
   ],
   "watch": "Check whether the biggest move is a one-off (campaign, outage, pricing) before planning around it.",
-  "week_ending": "2026-12-09",
+  "week_ending": "2026-12-10",
   "source": "rules",
-  "generated_at": "2026-12-10 16:43 UTC",
+  "generated_at": "2026-12-11 17:56 UTC",
   "facts": [
     {
       "market": "India",
       "stage": "Scaling",
       "signups": 2522,
-      "signups_wow": -0.003,
-      "mrr": 1253678,
+      "signups_wow": -0.009,
+      "mrr": 1256427,
       "mrr_wow": 0.014,
-      "weekly_churn_rate": 0.0096,
-      "churn_change_pts": 0.02
+      "weekly_churn_rate": 0.0098,
+      "churn_change_pts": 0.05
     },
     {
       "market": "Japan",
       "stage": "Mature",
-      "signups": 844,
-      "signups_wow": 0.004,
-      "mrr": 1133288,
+      "signups": 849,
+      "signups_wow": 0.002,
+      "mrr": 1134083,
       "mrr_wow": 0.005,
       "weekly_churn_rate": 0.0042,
-      "churn_change_pts": 0.01
+      "churn_change_pts": -0.0
     },
     {
       "market": "Korea",
       "stage": "Growing",
-      "signups": 988,
-      "signups_wow": 0.101,
-      "mrr": 630533,
+      "signups": 996,
+      "signups_wow": 0.089,
+      "mrr": 631928,
       "mrr_wow": 0.012,
-      "weekly_churn_rate": 0.0054,
-      "churn_change_pts": -0.02
+      "weekly_churn_rate": 0.0055,
+      "churn_change_pts": 0.0
     },
     {
       "market": "Southeast Asia",
       "stage": "Early",
-      "signups": 909,
-      "signups_wow": 0.063,
-      "mrr": 358852,
+      "signups": 891,
+      "signups_wow": 0.015,
+      "mrr": 359825,
       "mrr_wow": 0.017,
-      "weekly_churn_rate": 0.0122,
-      "churn_change_pts": 0.01
+      "weekly_churn_rate": 0.012,
+      "churn_change_pts": -0.01
     }
   ]
 }
