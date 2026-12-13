@@ -1,29 +1,29 @@
 {
-  "headline": "A steady week. MRR is $3,388,405 and no market moved more than 8%.",
+  "headline": "A steady week. MRR is $3,392,000 and no market moved more than 8%.",
   "bullets": [
     "No market moved more than 8% this week. A steady week."
   ],
   "watch": "Check whether the biggest move is a one-off (campaign, outage, pricing) before planning around it.",
-  "week_ending": "2026-12-11",
+  "week_ending": "2026-12-12",
   "source": "rules",
-  "generated_at": "2026-12-12 16:47 UTC",
+  "generated_at": "2026-12-13 15:51 UTC",
   "facts": [
     {
       "market": "India",
       "stage": "Scaling",
-      "signups": 2515,
-      "signups_wow": -0.008,
-      "mrr": 1259336,
+      "signups": 2532,
+      "signups_wow": -0.012,
+      "mrr": 1261115,
       "mrr_wow": 0.014,
-      "weekly_churn_rate": 0.0097,
-      "churn_change_pts": 0.01
+      "weekly_churn_rate": 0.0098,
+      "churn_change_pts": 0.02
     },
     {
       "market": "Japan",
       "stage": "Mature",
       "signups": 840,
-      "signups_wow": -0.007,
-      "mrr": 1134896,
+      "signups_wow": -0.016,
+      "mrr": 1135518,
       "mrr_wow": 0.005,
       "weekly_churn_rate": 0.0041,
       "churn_change_pts": -0.01
@@ -31,9 +31,9 @@
     {
       "market": "Korea",
       "stage": "Growing",
-      "signups": 987,
-      "signups_wow": 0.066,
-      "mrr": 633233,
+      "signups": 983,
+      "signups_wow": 0.047,
+      "mrr": 633963,
       "mrr_wow": 0.012,
       "weekly_churn_rate": 0.0055,
       "churn_change_pts": 0.01
@@ -41,11 +41,11 @@
     {
       "market": "Southeast Asia",
       "stage": "Early",
-      "signups": 886,
-      "signups_wow": 0.001,
-      "mrr": 360940,
+      "signups": 890,
+      "signups_wow": -0.002,
+      "mrr": 361404,
       "mrr_wow": 0.017,
-      "weekly_churn_rate": 0.0116,
+      "weekly_churn_rate": 0.0117,
       "churn_change_pts": -0.06
     }
   ]
