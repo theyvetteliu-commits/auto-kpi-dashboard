@@ -1,52 +1,52 @@
 {
-  "headline": "A steady week. MRR is $3,407,387 and no market moved more than 8%.",
+  "headline": "A steady week. MRR is $3,412,976 and no market moved more than 8%.",
   "bullets": [
     "No market moved more than 8% this week. A steady week."
   ],
   "watch": "Check whether the biggest move is a one-off (campaign, outage, pricing) before planning around it.",
-  "week_ending": "2026-12-15",
+  "week_ending": "2026-12-16",
   "source": "rules",
-  "generated_at": "2026-12-16 13:23 UTC",
+  "generated_at": "2026-12-17 08:18 UTC",
   "facts": [
     {
       "market": "India",
       "stage": "Scaling",
-      "signups": 2623,
-      "signups_wow": 0.024,
-      "mrr": 1269086,
-      "mrr_wow": 0.015,
-      "weekly_churn_rate": 0.0099,
-      "churn_change_pts": 0.03
+      "signups": 2653,
+      "signups_wow": 0.052,
+      "mrr": 1271806,
+      "mrr_wow": 0.014,
+      "weekly_churn_rate": 0.0101,
+      "churn_change_pts": 0.04
     },
     {
       "market": "Japan",
       "stage": "Mature",
-      "signups": 821,
-      "signups_wow": -0.038,
-      "mrr": 1137453,
-      "mrr_wow": 0.005,
-      "weekly_churn_rate": 0.004,
-      "churn_change_pts": -0.03
+      "signups": 818,
+      "signups_wow": -0.031,
+      "mrr": 1138265,
+      "mrr_wow": 0.004,
+      "weekly_churn_rate": 0.0041,
+      "churn_change_pts": -0.01
     },
     {
       "market": "Korea",
       "stage": "Growing",
-      "signups": 953,
-      "signups_wow": -0.021,
-      "mrr": 637042,
+      "signups": 941,
+      "signups_wow": -0.048,
+      "mrr": 638230,
       "mrr_wow": 0.012,
       "weekly_churn_rate": 0.0057,
-      "churn_change_pts": 0.02
+      "churn_change_pts": 0.03
     },
     {
       "market": "Southeast Asia",
       "stage": "Early",
       "signups": 888,
-      "signups_wow": -0.027,
-      "mrr": 363806,
-      "mrr_wow": 0.017,
-      "weekly_churn_rate": 0.0118,
-      "churn_change_pts": -0.05
+      "signups_wow": -0.023,
+      "mrr": 364675,
+      "mrr_wow": 0.016,
+      "weekly_churn_rate": 0.012,
+      "churn_change_pts": -0.02
     }
   ]
 }
